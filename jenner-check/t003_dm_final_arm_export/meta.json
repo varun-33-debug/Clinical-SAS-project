@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_dm_final_arm_export",
+  "source_file": "sas demography project.sas",
+  "source_blob_sha": "f7767efdf29a44bd1bc41b37874e64f30c643e9f",
+  "source_commit": "f18b2b99926779fed6824e707501b28b71e2f907",
+  "notes": "DM5/DM6/DM_FINAL block lifted verbatim from the source script's final section: PROC SORT + MERGE BY SUBJID onto a randomization dataset, the ARMCD/ARM/ACTARMCD/ACTARM derivation, and the labeled PROC SQL with explicit LENGTH= column specs (the SDTM export shape). Original two PROC IMPORTs (already-merged DM+EX pipeline, and the Rnd workbook) replaced with inline DATALINES matching the source workbooks' column shapes. Original LIBNAME SDTM pointed at a hardcoded Windows path; retargeted to %sysfunc(pathname(work)) so the LIBNAME-write step (DATA SDTM.DM) still exercises real library-engine I/O instead of being dropped. The trailing LIBNAME XPT XPORT step (writing to a hardcoded nested subdirectory) was not included, since it has no in-sandbox equivalent target; everything through the labeled PROC SQL and the SDTM library write is unmodified. Internal note (not for PR body): ACTARMCD/ACTARM come back missing for all rows -- this reproduces the source script's own comparison logic (line 107 compares TRT2 to two different literals in the same AND, which can never be true, and the source data itself codes treatment as 'TES' not 'TEST'), not a Jenner defect; expected.json does not pin these columns' values, only completion NOTEs."
+}

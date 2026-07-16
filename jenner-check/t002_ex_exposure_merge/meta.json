@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_ex_exposure_merge",
+  "source_file": "sas demography project.sas",
+  "source_blob_sha": "f7767efdf29a44bd1bc41b37874e64f30c643e9f",
+  "source_commit": "f18b2b99926779fed6824e707501b28b71e2f907",
+  "notes": "EX1/EX2/EX(merge) block lifted verbatim from the source script's exposure-domain section: split by VISIT into Period-1/Period-2 subsets, PROC SORT BY USUBJID, then a MERGE ... BY USUBJID with IN=A/IN=B union logic and a fallback that backfills a missing RFXENDTC from RFXSTDTC. Original PROC IMPORT of a hardcoded local xlsx path replaced with an inline DATALINES step (EX) matching the source workbook's EX-sheet column shape. Final merge output dataset renamed EX -> EXM only to avoid an isolated-bundle naming collision with the earlier import step (harmless local rename, not a logic change). Same IS8601DA output-format gap as t001 affects RFXSTDTC/RFXENDTC here too; tracked by the same regression test filed in EastAgile/jenner-language, not restated per-bundle."
+}

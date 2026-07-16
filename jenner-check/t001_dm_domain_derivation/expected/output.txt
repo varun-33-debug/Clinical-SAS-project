@@ -1,0 +1,12 @@
+                                       DM3 -- SDTM DM domain derivation (subset)
+
+  Obs      USUBJID  SITEID  AGE   AGEU  sex   RACE         RFSTDTC         RFICDTC
+    1  009/01-1-S1  1        20  YEARS  M    ASIAN  21478T 0:00:01  21475T 0:00:01
+    2  009/01-1-S2  1        25  YEARS  F    ASIAN  21478T 0:00:01  21472T 0:00:01
+    3  009/01-1-S3  1        24  YEARS  F    ASIAN  21478T 0:00:01  21475T 0:00:01
+    4  009/01-1-S4  1        24  YEARS  M    ASIAN  21478T 0:00:01  21473T 0:00:01
+    5  009/01-1-S5  1        21  YEARS  M    OTHER  21478T 0:00:01  21472T 0:00:01
+    6  009/01-1-S6  1        22  YEARS  M    ASIAN  21478T 0:00:01  21475T 0:00:01
+    7  009/01-1-S7  1        24  YEARS  M    ASIAN  21479T 0:00:01  21473T 0:00:01
+    8  009/01-1-S8  1        25  YEARS  M    ASIAN  21479T 0:00:01  21473T 0:00:01
+

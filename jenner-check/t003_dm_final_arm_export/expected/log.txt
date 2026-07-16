@@ -1,0 +1,64 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA DM4
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote DM4 (5 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA RND
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote RND (5 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=DM4
+
+NOTE: Read 5 rows from DM4.
+NOTE: Wrote DM4 (5 rows, 20 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=RND
+
+NOTE: Read 5 rows from RND.
+NOTE: Wrote RND (5 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA DM5
+
+NOTE: Stream 1 processed 5 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 5 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote DM5 (5 rows, 22 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA DM6
+
+
+NOTE: Read 5 rows from DM5.
+NOTE: Wrote DM6 (5 rows, 23 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table DM_FINAL created.
+NOTE: PROC SQL statement used.
+NOTE: Library SDTM assigned path=/tmp/work/r_fb01beebe2fb474e80d369c84a5d710b/work/e687128a-ca96-4caf-ab3a-aec908f064ac.
+NOTE: DATA SDTM.DM
+
+
+NOTE: Read 5 rows from DM6.
+NOTE: Wrote SDTM.DM (5 rows, 23 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=DM_FINAL
+
+NOTE: PROC PRINT completed: 5 observations printed, 7 variables
