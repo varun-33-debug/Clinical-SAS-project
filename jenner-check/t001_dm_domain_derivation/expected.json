@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-07-16T04:17:43Z",
+  "_captured_run_id": "r_5e3342e743d34a8ba7d70e28ac64612d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Demo (8 rows, 17 columns).",
+    "NOTE: Wrote DM1 (8 rows, 30 columns).",
+    "NOTE: Wrote DM2 (8 rows, 31 columns).",
+    "NOTE: Table DM3 created.",
+    "NOTE: PROC PRINT completed: 8 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,9 @@
+                                   DM_FINAL -- labeled SDTM DM export shape (subset)
+
+  Obs  Unique Subject Identifier  Subject Identifier for the Study  Planned Arm Code  Description of Planned Arm  Actual Arm Code  Description of Actual Arm  Country
+    1  009/01-1-S1                S1                                R-T               REFE-TEST                                 .                          .  IND
+    2  009/01-1-S2                S2                                T-R               REFE-TEST                                 .                          .  IND
+    3  009/01-1-S4                S4                                T-R               TEST-REFE                                 .                          .  IND
+    4  009/01-1-S5                S5                                T-R               TEST-REFE                                 .                          .  IND
+    5  009/01-1-S6                S6                                R-T               REFE-TEST                                 .                          .  IND
+

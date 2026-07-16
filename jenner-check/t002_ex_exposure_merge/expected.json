@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-07-16T04:22:00Z",
+  "_captured_run_id": "r_ae18e014ea724060aee7852ed3653efb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote EX (8 rows, 13 columns).",
+    "NOTE: Wrote EX1 (5 rows, 3 columns).",
+    "NOTE: Wrote EX2 (3 rows, 3 columns).",
+    "NOTE: Wrote EXM (5 rows, 5 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

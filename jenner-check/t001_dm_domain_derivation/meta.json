@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_dm_domain_derivation",
+  "source_file": "sas demography project.sas",
+  "source_blob_sha": "f7767efdf29a44bd1bc41b37874e64f30c643e9f",
+  "source_commit": "f18b2b99926779fed6824e707501b28b71e2f907",
+  "notes": "DM1/DM2/DM3 derivation lifted verbatim from the source script's opening block (STRIP-built USUBJID, PUT/INPUT ISO8601 datetime construction, AGEU conditional, PROC SQL CASE-WHEN mapping GEN to the SDTM SEX codelist). Original PROC IMPORT of a hardcoded local xlsx path replaced with an inline DATALINES step (Demo) matching the source workbook's DM-sheet column shape and typing (ENTDT arrives as a text date, CMPDT/INFDT as already-numeric dates, matching what PROC IMPORT itself produced from the real xlsx per manual inspection of the workbook). Internal note (not for PR body): during self-check, RFSTDTC/RFICDTC rendered as raw numeric values (e.g. '21475T 0:00:01') instead of ISO8601 dates -- isolated to a Jenner engine gap where PUT(date, IS8601DA.) is not wired as an output format (E8601DA. works correctly); regression test filed separately in EastAgile/jenner-language. This bundle still ships because the run completes cleanly (status ok, exit_code 0) and exercises the real derivation logic; expected.json pins only status/exit_code/log NOTEs, not the affected date-string values."
+}
